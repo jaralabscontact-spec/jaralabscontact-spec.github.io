@@ -1,0 +1,24 @@
+{
+  "format": "JaraLabs audio provenance 1",
+  "note": "C2PA sidecars belong to the original WAV outputs; the MP3 derivatives have different hashes and are not claimed to be signed by Adobe. Original credentialed WAVs are preserved in the project evidence.",
+  "assets": [
+    {
+      "file": "assets/sounds/carretilla_1.mp3",
+      "sha256": "b2b76961251da48e94cc10b8dde8d146fdc4ffb23ccbe1646e0add4ff14d2524",
+      "original_wav_sha256": "ae854a156ab1b7389bd6e0dd71f95dca71b900a662a8be180a4d7afad68f9eee",
+      "original_content_credentials": "carretilla_1_original.c2pa",
+      "generated_utc": "2026-05-08T23:58:51+00:00",
+      "generator": "Adobe Firefly 1.1 / audio_text2sfx",
+      "changes": "WAV converted to MP3 and resampled from48000 to44100Hz; duration unchanged."
+    },
+    {
+      "file": "assets/sounds/carretillas_2.mp3",
+      "sha256": "90fa27430de52e3a27359777916b3f38ffb089cd5a6c9960e6819c0a50c0c553",
+      "original_wav_sha256": "2fe4c0b3dd5db1f167736ed9ad430fda81b8b7f1755a2f484112a78abffad4fe",
+      "original_content_credentials": "carretillas_2_original.c2pa",
+      "generated_utc": "2026-05-08T23:56:23+00:00",
+      "generator": "Adobe Firefly 1.1 / audio_text2sfx",
+      "changes": "WAV converted to MP3 and resampled from48000 to44100Hz; duration unchanged."
+    }
+  ]
+}

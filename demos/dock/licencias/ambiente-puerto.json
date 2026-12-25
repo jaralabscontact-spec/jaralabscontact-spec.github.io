@@ -1,0 +1,25 @@
+{
+  "title": "Ambiente de mar y gaviotas / Sea and gulls ambience",
+  "asset": "assets/sounds/mar_gaviotas_ccby.wav",
+  "sha256": "ded5800007e89ee270aa617ef702b6df458481559afbd2728fee026aa33ce838",
+  "sources": [
+    {
+      "title": "Flock Seagulls",
+      "author": "Daniel Simion",
+      "source": "https://soundbible.com/2193-Flock-Seagulls.html",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "sha256": "a99be796577539cfae326e7a0798160808774d0c375fe3587b1d386482430f77"
+    },
+    {
+      "title": "Sea Waves",
+      "author": "Mike Koenig",
+      "source": "https://soundbible.com/885-Sea-Waves.html",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "sha256": "05df3e036af5700ee357be14db7593702c96eeb1307406c6998b523bac3a29e1"
+    }
+  ],
+  "changes": "Natural field recordings mixed and level-adjusted, converted to mono PCM16 at44100Hz; crossfaded into a60second loop. Original call timing preserved without periodic gates. Gulls raised approximately1dB from the approved natural preview, keeping the sea component unchanged.",
+  "license": "CC BY3.0 for this ambient mix and its licensed source recordings; this license does not apply to the rest of the game."
+}
