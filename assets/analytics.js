@@ -8,7 +8,7 @@
  addEventListener('jaralabs-game-state',e=>{if(e.detail?.game===game){enginePlaying=!!e.detail.playing;signal();}});
  const userInput=e=>{if(!e.isTrusted)return;if(e.type==='keydown'&&!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown',' ','a','d','w','s','Enter'].includes(e.key))return;const target=e.target;if(e.type==='pointerdown'&&!target.closest('canvas,[data-control],#app button'))return;lastInput=performance.now();signal(true);};
  addEventListener('pointerdown',userInput,{capture:true,passive:true});addEventListener('keydown',userInput,{capture:true});
- if(embedded){setInterval(()=>signal(),1000);document.addEventListener('visibilitychange',signal);return;}
+ if(embedded){setInterval(()=>signal(),1000);document.addEventListener('visibilitychange',()=>signal());return;}
  const known=['/','/en/','/dock-master/','/maletas-al-vuelo/','/en/dock-master/','/en/maletas-al-vuelo/','/platformer/','/demos/dock/','/demos/maletas/'];if(!known.includes(page))return;
  const english=document.documentElement.lang==='en',key='jaralabs.web.analytics.choice.v1',blocked=navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true||/bot|spider|crawler/i.test(navigator.userAgent);
  let choice=null;try{const stored=JSON.parse(localStorage.getItem(key)||'null');if(stored&&Date.now()-stored.at<180*86400000)choice=stored.allow===true;}catch{}
